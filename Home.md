@@ -1,0 +1,1 @@
+This project is a simulation and visualization of the classic Towers of Hanoi puzzle. It includes an implementation in Python, as well as providing an Arduino implementation for controlling an Arduino Braccio. We also include a Flutter App for a better UI experience.
